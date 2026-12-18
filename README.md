@@ -69,12 +69,6 @@ The following results were obtained and documented during the circuit analysis:
 | -3 dB Frequency | 220.68 kHz | 435.41 kHz | 557.48 kHz |
 | ICMR | 0.8–4.11 V | 0.708–4.02 V | 0.391–1.94 V |
 | Slew Rate | 10.58 V/µs | 9.38 V/µs | 2.28 V/µs |
-| W/L (M1, M2) | 30 | 30 | 60 |
-| W/L (M3, M4) | 3 | 3 | 40 |
-| W/L (M5) | 8 | 8 | 5 |
-| W/L (M6) | 13 | 13 | 15 |
-| W/L (M7) | 1 | 1 | 5 |
-| Supply Voltage | 5 V | 5 V | 2 V |
 
 ## 6. Observations
 
